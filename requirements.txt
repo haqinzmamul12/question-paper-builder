@@ -1,0 +1,6 @@
+streamlit
+python-docx
+PyMuPDF
+fitz 
+langchain_cohere
+langchain
